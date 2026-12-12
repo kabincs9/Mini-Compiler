@@ -21,3 +21,4 @@ A console-based mini compiler in C/C++ that translates a C-like subset into thre
 ```bash
 g++ -std=c++11 -o compiler src/*.cpp -I include
 ./compiler data/test1.c
+..
