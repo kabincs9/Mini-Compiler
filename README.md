@@ -1,4 +1,4 @@
-# Mini-Compiler
+# Mini-Compiler 
 
 ![C++11](https://img.shields.io/badge/C%2B%2B-11-blue?logo=cplusplus)
 ![Platform](https://img.shields.io/badge/interface-CLI-lightgrey)
